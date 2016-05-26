@@ -1,5 +1,3 @@
-## Building & installing
-
 Building and installing is as simple as `cd`'ing into the project root, executing the following commands:
 
 ```
