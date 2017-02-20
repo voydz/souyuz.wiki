@@ -1,3 +1,4 @@
+**THIS IS DEPRECATED SINCE SOUYUZ IS DISTRIBUTED AS A FASTLANE PLUGIN** 
 
 This is just a simple reference how `souyuz` could be integrated with the Xamarin.iOS platform as an fastlane action. It integrates as an replacement of `gym` so the lane context is prepared to be used with i.e. `pilot` or `deliver`.
 
