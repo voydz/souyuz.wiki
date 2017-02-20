@@ -1,3 +1,5 @@
+**THIS IS DEPRECATED SINCE SOUYUZ IS DISTRIBUTED AS A FASTLANE PLUGIN** 
+
 This is just a simple reference how `souyuz` could be integrated with the Xamarin.Android platform. It prepares the lane context to be used with i.e. `hockeyapp`.
 
 ```ruby
