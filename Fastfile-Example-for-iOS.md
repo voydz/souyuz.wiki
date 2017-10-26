@@ -9,6 +9,7 @@ platform :ios do
 
   desc 'Sets the target application version or displays the current one'
   lane :version do |options|
+    # modify app version using souyuz
     app_version(options)
   end
 
@@ -32,7 +33,7 @@ platform :ios do
   end
 
   desc 'Deploys the app to the appstore'
-  lane :deploy do |options|
+  lane :store do |options|
     provision(
       type: 'appstore'
     )
@@ -50,6 +51,7 @@ platform :ios do
     options[:build_target] ||= []
     options[:build_target] << 'Build'
 
+    # this basically invokes the core souyuz build engine
     souyuz(options)
   end
 
